@@ -97,17 +97,32 @@ export const projects: Project[] = [
       {
         src: "/images/projects/minha-gestao/print-1.png",
         alt: "Dashboard principal do Minha Gestão",
-        caption: "Visão geral financeira com resumo de receitas, despesas e saldo mensal.",
+        caption:
+          "Visão geral financeira com saldo geral, receitas, despesas, próximos vencimentos, cartões e cofrinhos.",
       },
       {
         src: "/images/projects/minha-gestao/print-2.png",
         alt: "Listagem e filtros de transações do Minha Gestão",
-        caption: "Gerenciamento de lançamentos com filtragem inteligente por contas e períodos.",
+        caption:
+          "Controle de entradas, saídas, transferências, lançamentos fixos e parcelados com busca e filtros por conta e status.",
       },
       {
         src: "/images/projects/minha-gestao/print-3.png",
-        alt: "Despesas recorrentes e planejamento no Minha Gestão",
-        caption: "Controle de despesas recorrentes e previsibilidade de gastos futuros.",
+        alt: "Gestão de cartões de crédito e faturas no Minha Gestão",
+        caption:
+          "Acompanhamento de limites disponíveis, faturas mensais e compras parceladas por cartão.",
+      },
+      {
+        src: "/images/projects/minha-gestao/print-4.png",
+        alt: "Cofrinhos e metas financeiras no Minha Gestão",
+        caption:
+          "Organização de objetivos financeiros com barra de progresso, acompanhamento de metas, aportes e resgates.",
+      },
+      {
+        src: "/images/projects/minha-gestao/print-5.png",
+        alt: "Relatórios e gráficos financeiros no Minha Gestão",
+        caption:
+          "Análise visual por período e conta com distribuição por categoria, método de pagamento e comparativo mensal.",
       },
     ],
     links: {

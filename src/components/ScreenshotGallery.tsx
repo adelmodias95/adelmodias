@@ -40,7 +40,7 @@ function ScreenshotFrame({
         src={shot.src}
         alt={shot.alt}
         onError={() => setFailed(true)}
-        className={`h-full w-full ${large ? "object-contain bg-bg" : "object-cover"}`}
+        className={`h-full w-full ${large ? "object-contain bg-bg" : "object-cover object-top"}`}
       />
     );
   }
