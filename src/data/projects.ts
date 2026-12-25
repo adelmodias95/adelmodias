@@ -135,11 +135,11 @@ export const projects: Project[] = [
     name: "Lucro na Rua",
     tagline: "Inteligência operacional e rentabilidade real para quem vive no trânsito.",
     summary:
-      "Sistema de gestão desenvolvido para motoristas e entregadores acompanharem turnos, ganhos, manutenções e métricas reais de rentabilidade.",
+      "Sistema de gestão financeira e operacional para motoristas e entregadores acompanharem diárias, repasses por aplicativo, abastecimentos, manutenções e lucro líquido real.",
     objective:
-      "Permitir que trabalhadores de aplicativo tomem decisões baseadas em dados reais, calculando lucro líquido, custo por km rodado, rendimento por hora e acompanhamento de metas.",
+      "Permitir que trabalhadores de aplicativo tomem decisões baseadas em dados reais, acompanhando diárias, repasses por plataforma, consumo de combustível, custos fixos rateados, custo por km, rendimento por hora e metas líquidas.",
     context:
-      "Olhar apenas para o faturamento bruto dos aplicativos esconde custos invisíveis como combustível, depreciação, troca de óleo e tempo parado. O Lucro na Rua transforma registros simples do turno em métricas confiáveis de lucro líquido.",
+      "Olhar apenas para o faturamento bruto dos aplicativos esconde custos invisíveis como combustível, aluguel do veículo, manutenção preventiva e km rodado em pausas. O Lucro na Rua transforma registros rápidos da rotina em relatórios claros de rentabilidade líquida.",
     category: "Mobilidade & Gestão",
     status: "Em produção",
     year: "2025",
@@ -150,51 +150,72 @@ export const projects: Project[] = [
     stack: ["React", "Next.js", "Node.js", "TypeScript", "PostgreSQL"],
     features: [
       {
-        title: "Registro de turnos e jornadas",
+        title: "Diárias e controle de jornadas",
         description:
-          "Acompanhamento de início e fim do expediente, quilometragem percorrida, horas online e faturamento consolidado por turno.",
+          "Início de jornada com registro de horário e odômetro, calendário mensal com status de meta, folgas e visualização em calendário ou lista.",
       },
       {
-        title: "Cálculo de lucro líquido real",
+        title: "Relatórios e lucro líquido real",
         description:
-          "Abatimento automático de despesas operacionais (combustível, alimentação, taxas e manutenções) para revelar o ganho efetivo.",
+          "Abatimento de gastos nas diárias, combustível, manutenção e custos fixos rateados, separando km trabalhado do deslocamento em pausas para calcular R$/km, R$/hora e custo/km consolidado.",
       },
       {
-        title: "Custo por km e ganho por hora",
+        title: "Repasses por aplicativo",
         description:
-          "Indicadores objetivos para avaliar quais horários, regiões e plataformas realmente compensam rodar.",
+          "Gestão de valores pagos, pendentes e cancelados por plataforma (iFood, Uber, 99 e Lalamove), vinculados às diárias e exibindo o líquido real após despesas.",
       },
       {
-        title: "Controle de manutenções",
+        title: "Abastecimentos e consumo real",
         description:
-          "Histórico de serviços e revisões do veículo vinculado ao uso real, ajudando a planejar gastos preventivos.",
+          "Histórico por veículo e posto com cálculo automático de consumo médio (km/L), preço médio pago por litro e custo medido por quilômetro rodado.",
       },
       {
-        title: "Acompanhamento de metas",
+        title: "Metas líquidas inteligentes",
         description:
-          "Definição de metas diárias, semanais ou mensais com visualização clara do progresso em tempo real.",
+          "Acompanhamento de metas mensais líquidas com barra de progresso, ritmo em tempo real e cálculo automático de quanto precisa faturar por dia útil restante.",
       },
       {
-        title: "Experiência mobile-first",
+        title: "Alertas de manutenção preventiva",
         description:
-          "Fluxos curtos e legíveis para preenchimento rápido entre corridas e entregas, sem distrações.",
+          "Monitoramento de revisões e itens do veículo (óleo, pastilha de freio, kit relação) por quilometragem e data, destacando prazos próximos ou atrasados.",
       },
     ],
     screenshots: [
       {
         src: "/images/projects/lucro-na-rua/print-1.png",
-        alt: "Painel de rentabilidade do Lucro na Rua",
-        caption: "Painel consolidado com lucro líquido, rendimento por hora e custo por km.",
+        alt: "Dashboard principal do Lucro na Rua",
+        caption:
+          "Visão geral com início rápido de jornada, comparativo mensal (bruto, líquido, km rodado e R$/km), meta ativa, repasses e alertas de manutenção.",
       },
       {
         src: "/images/projects/lucro-na-rua/print-2.png",
-        alt: "Registro de turnos e ganhos no Lucro na Rua",
-        caption: "Fluxo de registro de turnos, quilometragem e ganhos por plataforma.",
+        alt: "Calendário mensal de diárias no Lucro na Rua",
+        caption:
+          "Calendário interativo de diárias com status de meta atingida, parcial ou folga e resumo consolidado do mês.",
       },
       {
         src: "/images/projects/lucro-na-rua/print-3.png",
-        alt: "Controle de manutenções e metas no Lucro na Rua",
-        caption: "Histórico de manutenções preventivas e evolução das metas financeiras.",
+        alt: "Gestão de metas mensais no Lucro na Rua",
+        caption:
+          "Metas mensais líquidas com percentual atingido, ritmo de evolução e cálculo automático do valor necessário por dia restante.",
+      },
+      {
+        src: "/images/projects/lucro-na-rua/print-4.png",
+        alt: "Relatórios de faturamento e custos no Lucro na Rua",
+        caption:
+          "Análise detalhada por período com bruto, custos fixos e variáveis, R$/km, R$/hora, custo/km consolidado e gráficos de evolução.",
+      },
+      {
+        src: "/images/projects/lucro-na-rua/print-5.png",
+        alt: "Controle de repasses por aplicativo no Lucro na Rua",
+        caption:
+          "Acompanhamento de repasses de iFood, Uber, 99 e Lalamove com status, diárias vinculadas e líquido descontando despesas do período.",
+      },
+      {
+        src: "/images/projects/lucro-na-rua/print-6.png",
+        alt: "Histórico de abastecimentos e consumo no Lucro na Rua",
+        caption:
+          "Controle de abastecimentos por veículo e posto com consumo médio (km/L), preço médio por litro e custo real por km.",
       },
     ],
     links: {
