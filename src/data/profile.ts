@@ -112,7 +112,7 @@ export const profile: Profile = {
     },
   ],
   socials: {
-    email: "contato@adelmo.dev",
+    email: "adelmodias@outlook.com",
     github: "https://github.com/adelmodias95",
     githubHandle: "github.com/adelmodias95",
     linkedin: "https://www.linkedin.com/in/adelmodias",
